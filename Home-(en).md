@@ -32,3 +32,12 @@ Before you go through the decision tree, please register for the CDTS. It's impo
 ![CDTS version selection decision tree.](https://cenw-wscoe.github.io/sgdc-cdts/img/CDTS-Flow-Chart-En.png)
 
 Please see below for the results of your decision tree. We suggest you consult the main implementation pages (GCWeb / GCIntranet) first, the links below will guide you to the quick implementation checklists.
+
+1. GCWeb / version - Application - Target: You want to implement the Canada.ca theme with a custom header/footer and you want to test any new changes that are released.
+2. GCWeb / version - Default - Target: You want to implement the Canada.ca theme with the default header/footer and you want to test any new changes that are released.
+3. GCWeb / run - Application - Target: You want to implement the Canada.ca theme with a custom header/footer and you want to always be up to date with the latest WET and Canada.ca changes.
+4. GCWeb / run - Default - Target: You want to implement the Canada.ca theme with the default header/footer and you want to always be up to date with the latest WET and Canada.ca changes.
+5. GCIntranet / run - Default - Target: You want to implement the Intranet.canada.ca theme with the default header/footer and you want to always be up to date with the latest WET and intranet.canada.ca changes.
+6. GCIntranet / run - Application - Target: You want to implement the Intranet.canada.ca theme with a custom header/footer and you want to always be up to date with the latest WET and intranet.canada.ca changes.
+7. GCintranet / version - Default - Target: You want to implement the intranet.canada.ca theme with the default header/footer and you want to test any new changes that are released.
+8. GCIntranet / version - Application - Target: You want to implement the intranet.canada.ca with the custom header/footer and you want to test any new changes that are released.
