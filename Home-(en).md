@@ -17,3 +17,18 @@ The CDTS will help you meet the target option on the maturity model presented by
 * Aligned to Government of Canada (GoC) WRI
 * Aligned to Canada.ca Look and Feel (Information Architecture standard)
 * Includes “versioning” process for Web Experience Toolkit (WET) updates
+
+More information about the CDTS is available on the CDTS history page.
+
+## Which CDTS version is right for me?
+
+Before you go through the decision tree, please register for the CDTS. It's important you register so that you receive any announcements concerning the CDTS! In the decision tree below, the following questions will be asked:
+
+* What theme will you use? Simple question, do you want to use the GCWeb theme which is the Canada.ca look and feel or the GCIntranet theme which is the Intranet.canada.ca look and feel. Typically a public facing web asset will use the GCWeb theme and any intranet site will use the GCIntranet theme.
+* Do you require a versioning system? The versioning system question requires you to decide how you want to receive updates from the WET. If you answer yes this means you will NOT automatically receive any new WET updates. You will implement a "version" in your web asset and add a mechanism to keep this updated as you do your testing for each new WET version. If you answer no this means that you will automatically receive all new WET releases with no intervertion on your part using the "run" version. 
+  * Please note that whichever decision you make you will ALWAYS receive updates to the GCWeb theme related to the mega menu. Any common changes to the header/footer will be automatically pushed to your web asset. You need to have implemented the latest or two previous versions of the CDTS to obtain updates.
+* Will you need a custom header/footer? For this question you will need to decide if you need a custom header/footer. Keep in mind this is different than removing or adding certain elements that are allowed as per the C&IA specifications document. Any element that can be implemented using the C&IA specifications document does not require a custom header/footer and is available in the default version of the CDTS. Currently it is advisable to not implement a custom header/footer unless you have permission to do so from your department, TBS or Principal Publisher.
+
+![CDTS version selection decision tree.](https://cenw-wscoe.github.io/sgdc-cdts/img/CDTS-Flow-Chart-En.png)
+
+Please see below for the results of your decision tree. We suggest you consult the main implementation pages (GCWeb / GCIntranet) first, the links below will guide you to the quick implementation checklists.
