@@ -10,10 +10,10 @@ The purpose of the CDTS is essentially to deliver the presentation layer of the 
 The CDTS will help you meet the target option on the maturity model presented by Treasury Board Secretariat (TBS) for the Web Renewal Initiative (WRI). Easily implement the following:
 
 * Keep pace with the frequency of Canada.ca updates; 
-* *Implement updates within the required narrow timeframes;
-* *Reduce ongoing development and maintenance costs;
-* *Ensure Canada.ca requirements are implemented consistently;
-* *Enable centralized management of the presentation layer of all web assets by December 31st 2017 with centrally deployed templates.
+* * Implement updates within the required narrow timeframes;
+* * Reduce ongoing development and maintenance costs;
+* * Ensure Canada.ca requirements are implemented consistently;
+* * Enable centralized management of the presentation layer of all web assets by December 31st 2017 with centrally deployed templates.
 * Aligned to Government of Canada (GoC) WRI
 * Aligned to Canada.ca Look and Feel (Information Architecture standard)
 * Includes “versioning” process for Web Experience Toolkit (WET) updates
