@@ -1,9 +1,8 @@
-# Centrally Deployed Templates Solution (CDTS)
 CDTS: Centrally Deployed Templates Solution, IITB Branch Award: Excellence in Transforming our Business/Operations, GTEC: Distinction Awards
 
 > CDTS v4.0.32 has been released. Any issues can be reported to nc-sgdc-cdts-gd@hrsdc-rhdcc.gc.ca. Please note that the next release of the CDTS is scheduled for April 2020.
 
-## What is the Centrally Deployed Templates Solution (CDTS)?
+# What is the Centrally Deployed Templates Solution (CDTS)?
 
 The purpose of the CDTS is essentially to deliver the presentation layer of the Canada.ca theme or Intranet.canada.ca theme to web assets. It decouples the presentation layer from the business logic of a static website or web application and allows rapid updates across multiple networks.
 
@@ -20,7 +19,7 @@ The CDTS will help you meet the target option on the maturity model presented by
 
 More information about the CDTS is available on the CDTS history page.
 
-## Which CDTS version is right for me?
+# Which CDTS version is right for me?
 
 Before you go through the decision tree, please register for the CDTS. It's important you register so that you receive any announcements concerning the CDTS! In the decision tree below, the following questions will be asked:
 
