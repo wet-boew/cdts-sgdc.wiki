@@ -4,4 +4,4 @@ Centrally Deployed Templates Solution (CDTS) | Solution de gabarits à déploiem
 
 Visit the [Centrally Deployed Templates Solution (CDTS)](https://github.com/wet-boew/cdts-sgdc/wiki/Centrally-Deployed-Templates-Solution-(CDTS)) for the documentation.
 
-Visitez la [olution de gabarits à déploiement centralisé (SGDC)](https://github.com/wet-boew/cdts-sgdc/wiki/Centrally-Deployed-Templates-Solution-(CDTS)) pour la documentation.
+Visitez la [Solution de gabarits à déploiement centralisé (SGDC)](https://github.com/wet-boew/cdts-sgdc/wiki/Centrally-Deployed-Templates-Solution-(CDTS)) pour la documentation.
