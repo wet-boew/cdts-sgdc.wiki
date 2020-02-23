@@ -1,5 +1,5 @@
 
-About the CDTS
+# About the CDTS
 
 * [News and announcements](https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html#News_and_announcements)
 * [Register for the CDTS](https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html#Register_for_the_CDTS)
