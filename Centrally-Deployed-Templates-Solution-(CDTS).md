@@ -1,3 +1,5 @@
+[Home](#) | [Internet](#) | [Intranet](#) | [.NET / JAVA templates](#) | [Changelog](#)
+
 CDTS: Centrally Deployed Templates Solution, IITB Branch Award: Excellence in Transforming our Business/Operations, GTEC: Distinction Awards
 
 > CDTS v4.0.32 has been released. Any issues can be reported to nc-sgdc-cdts-gd@hrsdc-rhdcc.gc.ca. Please note that the next release of the CDTS is scheduled for April 2020.
